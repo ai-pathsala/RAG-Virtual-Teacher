@@ -2,7 +2,7 @@
 teacher.py — the virtual teacher's brain.
 
 Wraps:
-- A persona (the role/name the user gives, e.g. "Strict Physics Professor Mrs. Sharma")
+- A persona (the role/name the user gives, e.g. "Strict Physics Professor Mr. Mondal")
 - Conversation memory (rolling window, kept small so it fits the free-tier context)
 - Groq API calls (llama-3.1-8b-instant by default — free tier, fast)
 - Step-by-step teaching prompts
